@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Ishan Sandaruwan 👋
 
-<!--
-**ishansandaruwan/ishansandaruwan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT undergraduate and developer passionate about building practical software, Python automation tools, and modern web applications.
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🔭 **Currently working on:** Desktop utilities & media processing apps in Python (`CustomTkinter`, `OpenCV`).
+- 🌱 **Currently learning:** Full-stack web development, Git workflows, and AI integration.
+- 💬 **Ask me about:** Python scripting, troubleshooting, and automation.
+- 📫 **How to reach me:** [ishan02sandaruwan@gmail.com](mailto:ishan02sandaruwan@gmail.com) | [LinkedIn](https://www.linkedin.com/in/ishan-sandaruvan-b5a872278/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, HTML, CSS, JavaScript
+- **Frameworks & Libraries:** CustomTkinter, OpenCV, Pillow, yt-dlp
+- **Tools:** Git, GitHub, VS Code, Firebase
+
+### 📌 Featured Projects
+- **[WatermarkProject](https://github.com/ishansandaruwan/WatermarkProject)** — A desktop media watermark remover & quality enhancer built with Python and CustomTkinter.
+
+### ⚡ Fun Fact / Motto
+*Start small, commit regularly, and build things that solve real problems.*
